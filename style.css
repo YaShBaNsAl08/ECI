@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f7fb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    width: 500px;
+    background: #fff;
+    padding: 24px;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .08);
+}
+
+h2 {
+    margin-bottom: 18px;
+    font-size: 22px;
+}
+
+.wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 10px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    cursor: text;
+    transition: .25s;
+    min-height: 60px;
+}
+
+.wrapper:focus-within {
+    border-color: #111;
+}
+
+.chip {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #111;
+    color: #fff;
+    padding: 8px 12px;
+    border-radius: 30px;
+    animation: pop .25s ease;
+}
+
+@keyframes pop {
+    from {
+        opacity: 0;
+        transform: scale(.7);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.remove {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+input {
+    border: none;
+    outline: none;
+    flex: 1;
+    min-width: 180px;
+    font-size: 15px;
+    padding: 8px;
+}
+
+.helper {
+    margin-top: 12px;
+    font-size: 13px;
+    color: #777;
+}
+
+.error {
+    margin-top: 10px;
+    font-size: 13px;
+    color: #e53935;
+    height: 18px;
+}
